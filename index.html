@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>True</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="masthead" aria-labelledby="game-title">
+        <div class="brand-lockup">
+          <svg class="mark" viewBox="0 0 120 120" role="img" aria-label="Four connected word blocks">
+            <rect x="16" y="16" width="38" height="38" rx="7"></rect>
+            <rect x="66" y="16" width="38" height="38" rx="7"></rect>
+            <rect x="16" y="66" width="38" height="38" rx="7"></rect>
+            <rect x="66" y="66" width="38" height="38" rx="7"></rect>
+            <path d="M54 35h12M35 54v12M85 54v12M54 85h12"></path>
+          </svg>
+          <div>
+            <p class="eyebrow">word logic / daily-ish</p>
+            <h1 id="game-title">True</h1>
+          </div>
+        </div>
+        <div class="stats" aria-label="Game status">
+          <div>
+            <span id="solved-count">0</span>
+            <small>sets</small>
+          </div>
+          <div>
+            <span id="mistake-count">4</span>
+            <small>tries</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="stage" aria-label="Puzzle">
+        <div class="solved-groups" id="solved-groups" aria-live="polite"></div>
+        <div class="message" id="message" role="status">Find four groups of four related words.</div>
+        <div class="grid" id="grid" aria-label="Word tiles"></div>
+        <div class="toolbar" aria-label="Puzzle controls">
+          <button class="icon-button" id="shuffle-button" type="button" aria-label="Shuffle words" title="Shuffle words">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M16 3h5v5"></path>
+              <path d="M4 20 21 3"></path>
+              <path d="M21 16v5h-5"></path>
+              <path d="m15 15 6 6"></path>
+              <path d="m4 4 5 5"></path>
+            </svg>
+          </button>
+          <button id="clear-button" type="button">Clear</button>
+          <button id="submit-button" class="primary" type="button" disabled>True</button>
+          <button id="new-button" type="button">New</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
